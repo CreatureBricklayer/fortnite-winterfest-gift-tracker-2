@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creaturebricklayer.github.io/fortnite-winterfest-gift-tracker-2/sitemap.xml
